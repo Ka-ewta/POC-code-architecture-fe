@@ -1,0 +1,41 @@
+applicationName: "vms-plus-maintain-d-fe-dev"
+
+deployment:
+  image:
+    repository: registry.odds.team/vms-plus/web/vms-plus-maintain-d-fe
+    tag: "latest"
+    pullPolicy: IfNotPresent
+  env:
+    # Relative + same-origin: browser calls "/maintain-d/api/..." which this
+    # app's own Next.js server proxies to MAINTAIN_D_BE_INTERNAL_URL below.
+    NEXT_PUBLIC_API_URL:
+      value: "/maintain-d/api"
+    # Same as API_KEY on vms-plus-maintain-d-be-dev.
+    NEXT_PUBLIC_API_KEY:
+      value: "2c5SF8BDhWKzdTY5MIFXEh9PummQMhK8w2TIUobJnYbAxaUmYo1sYTc2Hwo3xNWj"
+    # Internal (cluster-only) address of vms-plus-maintain-d-be-dev, used
+    # server-side by rewrites() in next.config.ts - never exposed to the browser.
+    MAINTAIN_D_BE_INTERNAL_URL:
+      value: "http://vms-plus-maintain-d-be-dev:28082"
+    # Relative: same origin as vms-plus-main-fe-dev, hits main's existing
+    # /api ingress route directly (no new ingress rule required).
+    NEXT_PUBLIC_MAIN_API_URL:
+      value: "/api"
+    # Same as API_KEY on vms-plus-main-be-dev.
+    NEXT_PUBLIC_MAIN_API_KEY:
+      value: "2c5SF8BDhWKzdTY5MIFXEh9PummQMhK8w2TIUobJnYbAxaUmYo1sYTc2Hwo3xNWj"
+    NEXT_PUBLIC_MAIN_APP_URL:
+      value: "/"
+
+##########################################################
+# Ingress object for exposing this app at /maintain-d on
+# the SAME host as vms-plus-main-fe-dev
+##########################################################
+ingress:
+  enabled: true
+  ingressClassName: "nginx"
+  pathType: Prefix
+  hosts:
+    - host: "vmsplus-dev.pea.co.th"
+      paths:
+        - path: /maintain-d

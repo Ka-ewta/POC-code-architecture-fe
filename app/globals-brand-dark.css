@@ -1,0 +1,938 @@
+/* Auto-invert brand colors in dark mode */
+/* When using bg-brand-50 in light mode, it becomes brand-950 in dark mode */
+
+/* ========================================
+   SUCCESS COLORS (GREEN) - AUTO INVERT
+   ======================================== */
+
+/* Background colors */
+.dark-mode .bg-success-25 {
+  background-color: #053321 !important;
+  /* success-950 */
+}
+
+.dark-mode .bg-success-50 {
+  background-color: #054F31 !important;
+  /* success-900 */
+}
+
+.dark-mode .bg-success-100 {
+  background-color: #05603A !important;
+  /* success-800 */
+}
+
+.dark-mode .bg-success-200 {
+  background-color: #027A48 !important;
+  /* success-700 */
+}
+
+.dark-mode .bg-success-300 {
+  background-color: #039855 !important;
+  /* success-600 */
+}
+
+.dark-mode .bg-success-400 {
+  background-color: #12B76A !important;
+  /* success-500 */
+}
+
+.dark-mode .bg-success-500 {
+  background-color: #32D583 !important;
+  /* success-400 */
+}
+
+.dark-mode .bg-success-600 {
+  background-color: #6CE9A6 !important;
+  /* success-300 */
+}
+
+.dark-mode .bg-success-700 {
+  background-color: #A6F4C5 !important;
+  /* success-200 */
+}
+
+.dark-mode .bg-success-800 {
+  background-color: #D1FADF !important;
+  /* success-100 */
+}
+
+.dark-mode .bg-success-900 {
+  background-color: #ECFDF3 !important;
+  /* success-50 */
+}
+
+.dark-mode .bg-success-950 {
+  background-color: #F6FEF9 !important;
+  /* success-25 */
+}
+
+/* Text colors */
+.dark-mode .text-success-25 {
+  color: #053321 !important;
+}
+
+.dark-mode .text-success-50 {
+  color: #054F31 !important;
+}
+
+.dark-mode .text-success-100 {
+  color: #05603A !important;
+}
+
+.dark-mode .text-success-200 {
+  color: #027A48 !important;
+}
+
+.dark-mode .text-success-300 {
+  color: #039855 !important;
+}
+
+.dark-mode .text-success-400 {
+  color: #12B76A !important;
+}
+
+.dark-mode .text-success-500 {
+  color: #32D583 !important;
+}
+
+.dark-mode .text-success-600 {
+  color: #6CE9A6 !important;
+}
+
+.dark-mode .text-success-700 {
+  color: #A6F4C5 !important;
+}
+
+.dark-mode .text-success-800 {
+  color: #D1FADF !important;
+}
+
+.dark-mode .text-success-900 {
+  color: #ECFDF3 !important;
+}
+
+.dark-mode .text-success-950 {
+  color: #F6FEF9 !important;
+}
+
+/* Border colors */
+.dark-mode .border-success-25 {
+  border-color: #053321 !important;
+}
+
+.dark-mode .border-success-50 {
+  border-color: #054F31 !important;
+}
+
+.dark-mode .border-success-100 {
+  border-color: #05603A !important;
+}
+
+.dark-mode .border-success-200 {
+  border-color: #027A48 !important;
+}
+
+.dark-mode .border-success-300 {
+  border-color: #039855 !important;
+}
+
+.dark-mode .border-success-400 {
+  border-color: #12B76A !important;
+}
+
+.dark-mode .border-success-500 {
+  border-color: #32D583 !important;
+}
+
+.dark-mode .border-success-600 {
+  border-color: #6CE9A6 !important;
+}
+
+.dark-mode .border-success-700 {
+  border-color: #A6F4C5 !important;
+}
+
+.dark-mode .border-success-800 {
+  border-color: #D1FADF !important;
+}
+
+.dark-mode .border-success-900 {
+  border-color: #ECFDF3 !important;
+}
+
+.dark-mode .border-success-950 {
+  border-color: #F6FEF9 !important;
+}
+
+/* ========================================
+   WARNING COLORS (ORANGE) - AUTO INVERT
+   ======================================== */
+
+/* Background colors */
+.dark-mode .bg-warning-25 {
+  background-color: #4E1D09 !important;
+  /* warning-950 */
+}
+
+.dark-mode .bg-warning-50 {
+  background-color: #7A2E0E !important;
+  /* warning-900 */
+}
+
+.dark-mode .bg-warning-100 {
+  background-color: #93370D !important;
+  /* warning-800 */
+}
+
+.dark-mode .bg-warning-200 {
+  background-color: #B54708 !important;
+  /* warning-700 */
+}
+
+.dark-mode .bg-warning-300 {
+  background-color: #DC6803 !important;
+  /* warning-600 */
+}
+
+.dark-mode .bg-warning-400 {
+  background-color: #F79009 !important;
+  /* warning-500 */
+}
+
+.dark-mode .bg-warning-500 {
+  background-color: #FDB022 !important;
+  /* warning-400 */
+}
+
+.dark-mode .bg-warning-600 {
+  background-color: #FEC84B !important;
+  /* warning-300 */
+}
+
+.dark-mode .bg-warning-700 {
+  background-color: #FEDF89 !important;
+  /* warning-200 */
+}
+
+.dark-mode .bg-warning-800 {
+  background-color: #FEF0C7 !important;
+  /* warning-100 */
+}
+
+.dark-mode .bg-warning-900 {
+  background-color: #FFFAEB !important;
+  /* warning-50 */
+}
+
+.dark-mode .bg-warning-950 {
+  background-color: #FFFCF5 !important;
+  /* warning-25 */
+}
+
+/* Text colors */
+.dark-mode .text-warning-25 {
+  color: #4E1D09 !important;
+}
+
+.dark-mode .text-warning-50 {
+  color: #7A2E0E !important;
+}
+
+.dark-mode .text-warning-100 {
+  color: #93370D !important;
+}
+
+.dark-mode .text-warning-200 {
+  color: #B54708 !important;
+}
+
+.dark-mode .text-warning-300 {
+  color: #DC6803 !important;
+}
+
+.dark-mode .text-warning-400 {
+  color: #F79009 !important;
+}
+
+.dark-mode .text-warning-500 {
+  color: #FDB022 !important;
+}
+
+.dark-mode .text-warning-600 {
+  color: #FEC84B !important;
+}
+
+.dark-mode .text-warning-700 {
+  color: #FEDF89 !important;
+}
+
+.dark-mode .text-warning-800 {
+  color: #FEF0C7 !important;
+}
+
+.dark-mode .text-warning-900 {
+  color: #FFFAEB !important;
+}
+
+.dark-mode .text-warning-950 {
+  color: #FFFCF5 !important;
+}
+
+/* Border colors */
+.dark-mode .border-warning-25 {
+  border-color: #4E1D09 !important;
+}
+
+.dark-mode .border-warning-50 {
+  border-color: #7A2E0E !important;
+}
+
+.dark-mode .border-warning-100 {
+  border-color: #93370D !important;
+}
+
+.dark-mode .border-warning-200 {
+  border-color: #B54708 !important;
+}
+
+.dark-mode .border-warning-300 {
+  border-color: #DC6803 !important;
+}
+
+.dark-mode .border-warning-400 {
+  border-color: #F79009 !important;
+}
+
+.dark-mode .border-warning-500 {
+  border-color: #FDB022 !important;
+}
+
+.dark-mode .border-warning-600 {
+  border-color: #FEC84B !important;
+}
+
+.dark-mode .border-warning-700 {
+  border-color: #FEDF89 !important;
+}
+
+.dark-mode .border-warning-800 {
+  border-color: #FEF0C7 !important;
+}
+
+.dark-mode .border-warning-900 {
+  border-color: #FFFAEB !important;
+}
+
+.dark-mode .border-warning-950 {
+  border-color: #FFFCF5 !important;
+}
+
+/* ========================================
+   ERROR COLORS (RED) - AUTO INVERT
+   ======================================== */
+
+/* Background colors */
+.dark-mode .bg-error-25 {
+  background-color: #55160C !important;
+  /* error-950 */
+}
+
+.dark-mode .bg-error-50 {
+  background-color: #7A271A !important;
+  /* error-900 */
+}
+
+.dark-mode .bg-error-100 {
+  background-color: #912018 !important;
+  /* error-800 */
+}
+
+.dark-mode .bg-error-200 {
+  background-color: #B42318 !important;
+  /* error-700 */
+}
+
+.dark-mode .bg-error-300 {
+  background-color: #D92D20 !important;
+  /* error-600 */
+}
+
+.dark-mode .bg-error-400 {
+  background-color: #F04438 !important;
+  /* error-500 */
+}
+
+.dark-mode .bg-error-500 {
+  background-color: #F97066 !important;
+  /* error-400 */
+}
+
+.dark-mode .bg-error-600 {
+  background-color: #FDA29B !important;
+  /* error-300 */
+}
+
+.dark-mode .bg-error-700 {
+  background-color: #FECDCA !important;
+  /* error-200 */
+}
+
+.dark-mode .bg-error-800 {
+  background-color: #FEE4E2 !important;
+  /* error-100 */
+}
+
+.dark-mode .bg-error-900 {
+  background-color: #FEF3F2 !important;
+  /* error-50 */
+}
+
+.dark-mode .bg-error-950 {
+  background-color: #FFFBFA !important;
+  /* error-25 */
+}
+
+/* Text colors */
+.dark-mode .text-error-25 {
+  color: #55160C !important;
+}
+
+.dark-mode .text-error-50 {
+  color: #7A271A !important;
+}
+
+.dark-mode .text-error-100 {
+  color: #912018 !important;
+}
+
+.dark-mode .text-error-200 {
+  color: #B42318 !important;
+}
+
+.dark-mode .text-error-300 {
+  color: #D92D20 !important;
+}
+
+.dark-mode .text-error-400 {
+  color: #F04438 !important;
+}
+
+.dark-mode .text-error-500 {
+  color: #F97066 !important;
+}
+
+.dark-mode .text-error-600 {
+  color: #FDA29B !important;
+}
+
+.dark-mode .text-error-700 {
+  color: #FECDCA !important;
+}
+
+.dark-mode .text-error-800 {
+  color: #FEE4E2 !important;
+}
+
+.dark-mode .text-error-900 {
+  color: #FEF3F2 !important;
+}
+
+.dark-mode .text-error-950 {
+  color: #FFFBFA !important;
+}
+
+/* Border colors */
+.dark-mode .border-error-25 {
+  border-color: #55160C !important;
+}
+
+.dark-mode .border-error-50 {
+  border-color: #7A271A !important;
+}
+
+.dark-mode .border-error-100 {
+  border-color: #912018 !important;
+}
+
+.dark-mode .border-error-200 {
+  border-color: #B42318 !important;
+}
+
+.dark-mode .border-error-300 {
+  border-color: #D92D20 !important;
+}
+
+.dark-mode .border-error-400 {
+  border-color: #F04438 !important;
+}
+
+.dark-mode .border-error-500 {
+  border-color: #F97066 !important;
+}
+
+.dark-mode .border-error-600 {
+  border-color: #FDA29B !important;
+}
+
+.dark-mode .border-error-700 {
+  border-color: #FECDCA !important;
+}
+
+.dark-mode .border-error-800 {
+  border-color: #FEE4E2 !important;
+}
+
+.dark-mode .border-error-900 {
+  border-color: #FEF3F2 !important;
+}
+
+.dark-mode .border-error-950 {
+  border-color: #FFFBFA !important;
+}
+
+/* ========================================
+   BLUE COLORS - AUTO INVERT
+   ======================================== */
+
+/* Background colors */
+.dark-mode .bg-blue-25 {
+  background-color: #102A56 !important;
+  /* blue-950 */
+}
+
+.dark-mode .bg-blue-50 {
+  background-color: #194185 !important;
+  /* blue-900 */
+}
+
+.dark-mode .bg-blue-100 {
+  background-color: #1849A9 !important;
+  /* blue-800 */
+}
+
+.dark-mode .bg-blue-200 {
+  background-color: #175CD3 !important;
+  /* blue-700 */
+}
+
+.dark-mode .bg-blue-300 {
+  background-color: #1570EF !important;
+  /* blue-600 */
+}
+
+.dark-mode .bg-blue-400 {
+  background-color: #2E90FA !important;
+  /* blue-500 */
+}
+
+.dark-mode .bg-blue-500 {
+  background-color: #53B1FD !important;
+  /* blue-400 */
+}
+
+.dark-mode .bg-blue-600 {
+  background-color: #84CAFF !important;
+  /* blue-300 */
+}
+
+.dark-mode .bg-blue-700 {
+  background-color: #B2DDFF !important;
+  /* blue-200 */
+}
+
+.dark-mode .bg-blue-800 {
+  background-color: #D1E9FF !important;
+  /* blue-100 */
+}
+
+.dark-mode .bg-blue-900 {
+  background-color: #EFF8FF !important;
+  /* blue-50 */
+}
+
+.dark-mode .bg-blue-950 {
+  background-color: #F5FAFF !important;
+  /* blue-25 */
+}
+
+/* Text colors */
+.dark-mode .text-blue-25 {
+  color: #102A56 !important;
+}
+
+.dark-mode .text-blue-50 {
+  color: #194185 !important;
+}
+
+.dark-mode .text-blue-100 {
+  color: #1849A9 !important;
+}
+
+.dark-mode .text-blue-200 {
+  color: #175CD3 !important;
+}
+
+.dark-mode .text-blue-300 {
+  color: #1570EF !important;
+}
+
+.dark-mode .text-blue-400 {
+  color: #2E90FA !important;
+}
+
+.dark-mode .text-blue-500 {
+  color: #53B1FD !important;
+}
+
+.dark-mode .text-blue-600 {
+  color: #84CAFF !important;
+}
+
+.dark-mode .text-blue-700 {
+  color: #B2DDFF !important;
+}
+
+.dark-mode .text-blue-800 {
+  color: #D1E9FF !important;
+}
+
+.dark-mode .text-blue-900 {
+  color: #EFF8FF !important;
+}
+
+.dark-mode .text-blue-950 {
+  color: #F5FAFF !important;
+}
+
+/* Border colors */
+.dark-mode .border-blue-25 {
+  border-color: #102A56 !important;
+}
+
+.dark-mode .border-blue-50 {
+  border-color: #194185 !important;
+}
+
+.dark-mode .border-blue-100 {
+  border-color: #1849A9 !important;
+}
+
+.dark-mode .border-blue-200 {
+  border-color: #175CD3 !important;
+}
+
+.dark-mode .border-blue-300 {
+  border-color: #1570EF !important;
+}
+
+.dark-mode .border-blue-400 {
+  border-color: #2E90FA !important;
+}
+
+.dark-mode .border-blue-500 {
+  border-color: #53B1FD !important;
+}
+
+.dark-mode .border-blue-600 {
+  border-color: #84CAFF !important;
+}
+
+.dark-mode .border-blue-700 {
+  border-color: #B2DDFF !important;
+}
+
+.dark-mode .border-blue-800 {
+  border-color: #D1E9FF !important;
+}
+
+.dark-mode .border-blue-900 {
+  border-color: #EFF8FF !important;
+}
+
+.dark-mode .border-blue-950 {
+  border-color: #F5FAFF !important;
+}
+
+
+/* ========================================
+   GRAY COLORS - AUTO INVERT
+   ======================================== */
+
+/* Background colors */
+.dark-mode .bg-gray-25 {
+  background-color: #0C111D !important;
+  /* gray-950 */
+}
+
+.dark-mode .bg-gray-50 {
+  background-color: #101828 !important;
+  /* gray-900 */
+}
+
+.dark-mode .bg-gray-100 {
+  background-color: #1D2939 !important;
+  /* gray-800 */
+}
+
+.dark-mode .bg-gray-200 {
+  background-color: #344054 !important;
+  /* gray-700 */
+}
+
+.dark-mode .bg-gray-300 {
+  background-color: #475467 !important;
+  /* gray-600 */
+}
+
+.dark-mode .bg-gray-400 {
+  background-color: #667085 !important;
+  /* gray-500 */
+}
+
+.dark-mode .bg-gray-500 {
+  background-color: #98A2B3 !important;
+  /* gray-400 */
+}
+
+.dark-mode .bg-gray-600 {
+  background-color: #D0D5DD !important;
+  /* gray-300 */
+}
+
+.dark-mode .bg-gray-700 {
+  background-color: #E4E7EC !important;
+  /* gray-200 */
+}
+
+.dark-mode .bg-gray-800 {
+  background-color: #F2F4F7 !important;
+  /* gray-100 */
+}
+
+.dark-mode .bg-gray-900 {
+  background-color: #F9FAFB !important;
+  /* gray-50 */
+}
+
+.dark-mode .bg-gray-950 {
+  background-color: #FCFCFD !important;
+  /* gray-25 */
+}
+
+/* Text colors */
+.dark-mode .text-gray-25 {
+  color: #0C111D !important;
+}
+
+.dark-mode .text-gray-50 {
+  color: #101828 !important;
+}
+
+.dark-mode .text-gray-100 {
+  color: #1D2939 !important;
+}
+
+.dark-mode .text-gray-200 {
+  color: #344054 !important;
+}
+
+.dark-mode .text-gray-300 {
+  color: #475467 !important;
+}
+
+.dark-mode .text-gray-400 {
+  color: #667085 !important;
+}
+
+.dark-mode .text-gray-500 {
+  color: #98A2B3 !important;
+}
+
+.dark-mode .text-gray-600 {
+  color: #D0D5DD !important;
+}
+
+.dark-mode .text-gray-700 {
+  color: #E4E7EC !important;
+}
+
+.dark-mode .text-gray-800 {
+  color: #F2F4F7 !important;
+}
+
+.dark-mode .text-gray-900 {
+  color: #F9FAFB !important;
+}
+
+.dark-mode .text-gray-950 {
+  color: #FCFCFD !important;
+}
+
+/* Border colors */
+.dark-mode .border-gray-25 {
+  border-color: #0C111D !important;
+}
+
+.dark-mode .border-gray-50 {
+  border-color: #101828 !important;
+}
+
+.dark-mode .border-gray-100 {
+  border-color: #1D2939 !important;
+}
+
+.dark-mode .border-gray-200 {
+  border-color: #344054 !important;
+}
+
+.dark-mode .border-gray-300 {
+  border-color: #475467 !important;
+}
+
+.dark-mode .border-gray-400 {
+  border-color: #667085 !important;
+}
+
+.dark-mode .border-gray-500 {
+  border-color: #98A2B3 !important;
+}
+
+.dark-mode .border-gray-600 {
+  border-color: #D0D5DD !important;
+}
+
+.dark-mode .border-gray-700 {
+  border-color: #E4E7EC !important;
+}
+
+.dark-mode .border-gray-800 {
+  border-color: #F2F4F7 !important;
+}
+
+.dark-mode .border-gray-900 {
+  border-color: #F9FAFB !important;
+}
+
+.dark-mode .border-gray-950 {
+  border-color: #FCFCFD !important;
+}
+
+/* =
+=======================================
+   SURFACE & BORDER PRIMARY COLORS
+   ======================================== */
+
+/* Surface primary background */
+.dark-mode .bg-surface-primary {
+  background-color: #0C111D !important;
+}
+
+/* Border primary */
+.dark-mode .border-border-primary {
+  border-color: #61646C !important;
+}
+
+/* Text secondary */
+.dark-mode .text-text-secondary {
+  color: #CECFD2 !important;
+}
+
+/* ========================================
+   HOVER STATES - AUTO INVERT
+   ======================================== */
+
+/* Brand hover backgrounds */
+.dark-mode .hover\:bg-brand-50:hover {
+  background-color: #A80689 !important;
+}
+
+.dark-mode .hover\:bg-brand-100:hover {
+  background-color: #CF07AA !important;
+}
+
+.dark-mode .hover\:bg-brand-200:hover {
+  background-color: #F712CC !important;
+}
+
+.dark-mode .hover\:bg-brand-600:hover {
+  background-color: #FDBAF0 !important;
+}
+
+.dark-mode .hover\:bg-brand-700:hover {
+  background-color: #FED8F6 !important;
+}
+
+/* Brand hover text */
+.dark-mode .hover\:text-brand-50:hover {
+  color: #A80689 !important;
+}
+
+.dark-mode .hover\:text-brand-600:hover {
+  color: #FDBAF0 !important;
+}
+
+.dark-mode .hover\:text-brand-700:hover {
+  color: #FED8F6 !important;
+}
+
+/* Gray hover backgrounds */
+.dark-mode .hover\:bg-gray-50:hover {
+  background-color: #101828 !important;
+}
+
+.dark-mode .hover\:bg-gray-100:hover {
+  background-color: #1D2939 !important;
+}
+
+.dark-mode .hover\:bg-gray-200:hover {
+  background-color: #344054 !important;
+}
+
+/* Gray hover text */
+.dark-mode .hover\:text-gray-400:hover {
+  color: #667085 !important;
+}
+
+.dark-mode .hover\:text-gray-500:hover {
+  color: #98A2B3 !important;
+}
+
+.dark-mode .hover\:text-gray-600:hover {
+  color: #D0D5DD !important;
+}
+
+/* Success hover */
+.dark-mode .hover\:bg-success-50:hover {
+  background-color: #054F31 !important;
+}
+
+.dark-mode .hover\:text-success-600:hover {
+  color: #6CE9A6 !important;
+}
+
+/* Error hover */
+.dark-mode .hover\:bg-error-50:hover {
+  background-color: #7A271A !important;
+}
+
+.dark-mode .hover\:text-error-600:hover {
+  color: #FDA29B !important;
+}
+
+/* Warning hover */
+.dark-mode .hover\:bg-warning-50:hover {
+  background-color: #7A2E0E !important;
+}
+
+.dark-mode .hover\:text-warning-600:hover {
+  color: #FEC84B !important;
+}
+
+/* Blue hover */
+.dark-mode .hover\:bg-blue-50:hover {
+  background-color: #194185 !important;
+}
+
+.dark-mode .hover\:text-blue-600:hover {
+  color: #84CAFF !important;
+}

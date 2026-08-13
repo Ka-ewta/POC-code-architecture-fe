@@ -1,0 +1,72 @@
+include:
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "build-base.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "build.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "sqa-sonarqube.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "sqa-dependency-check.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "sqa-trivy.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "artifact.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "update-deployment-template.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "tag-uat.yml"
+  - project: "developer/share/ci"
+    ref: next.js-0.1.0
+    file: "tag-production.yml"
+
+build:
+  timeout: 2h
+  variables:
+    KUBERNETES_EPHEMERAL_STORAGE_LIMIT: "30Gi"
+    KUBERNETES_MEMORY_LIMIT: "4Gi"
+    KUBERNETES_MEMORY_REQUEST: "2Gi"
+
+variables:
+  IMAGE_REPOSITORY: "${HARBOR_URL}/vms-plus/web/vms-plus-maintain-d-fe"
+  VALUES_FILE_PATH: "web/vms-plus-maintain-d-fe"
+  DOWNSTREAM_DEPLOYMENT_PATH: developer/vms-plus/deployment
+  GROUP_NAME: "vms-plus"
+
+stages:
+  - build-base
+  - build
+  - sqa
+  - artifact
+  - update-deployment
+  - tag-uat
+  - update-deployment-uat
+  - tag-production
+  - update-deployment-production
+
+workflow:
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'
+    - if: "$CI_COMMIT_TAG"
+
+update-deployment-dev:
+  extends: .update-deployment-template-dev
+  variables:
+    UPSTREAM_VALUES_FILE_FULL_PATH: "${VALUES_FILE_PATH}/values.dev.yml"
+
+update-deployment-uat:
+  extends: .update-deployment-template-uat
+  variables:
+    UPSTREAM_VALUES_FILE_FULL_PATH: "${VALUES_FILE_PATH}/values.uat.yml"
+
+update-deployment-production:
+  extends: .update-deployment-template-production
+  variables:
+    UPSTREAM_VALUES_FILE_FULL_PATH: "${VALUES_FILE_PATH}/values.prod.yml"

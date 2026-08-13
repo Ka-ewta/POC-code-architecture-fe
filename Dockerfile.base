@@ -1,0 +1,9 @@
+ARG IMAGE_PREFIX
+FROM ${IMAGE_PREFIX}/node:22-alpine
+WORKDIR /app
+COPY . .
+RUN apk add --no-cache git libc6-compat=1.1.0-r4
+RUN corepack enable && corepack prepare pnpm@latest --activate
+COPY package.json ./
+RUN pnpm install
+USER node

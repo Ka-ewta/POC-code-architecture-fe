@@ -1,0 +1,33 @@
+applicationName: "vms-plus-maintain-d-fe-uat"
+
+deployment:
+  image:
+    repository: registry.odds.team/vms-plus/web/vms-plus-maintain-d-fe
+    tag: "latest"
+    pullPolicy: IfNotPresent
+  env:
+    NEXT_PUBLIC_API_URL:
+      value: "/maintain-d/api"
+    NEXT_PUBLIC_API_KEY:
+      value: "replace-me"
+    MAINTAIN_D_BE_INTERNAL_URL:
+      value: "http://vms-plus-maintain-d-be-uat:28082"
+    NEXT_PUBLIC_MAIN_API_URL:
+      value: "/api"
+    NEXT_PUBLIC_MAIN_API_KEY:
+      value: "replace-me"
+    NEXT_PUBLIC_MAIN_APP_URL:
+      value: "/"
+
+##########################################################
+# Ingress object for exposing this app at /maintain-d on
+# the SAME host as vms-plus-main-fe-uat
+##########################################################
+ingress:
+  enabled: true
+  ingressClassName: "nginx"
+  pathType: Prefix
+  hosts:
+    - host: "replace-me-with-main-fe-uat-host"
+      paths:
+        - path: /maintain-d
